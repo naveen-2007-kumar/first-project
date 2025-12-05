@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ticket Reservation System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎟 Ticket Reservation System</h1>
+    <nav>
+      <ul>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#booking">Book Tickets</a></li>
+        <li><a href="#confirmation">Confirmation</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Events Section -->
+    <section id="events">
+      <h2>Available Events</h2>
+      <div class="event-list" id="eventList"></div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking">
+      <h2>Book Your Ticket</h2>
+      <form id="bookingForm">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" required>
+
+        <label for="event">Select Event:</label>
+        <select id="eventSelect" required></select>
+
+        <label for="seats">Number of Seats:</label>
+        <input type="number" id="seats" min="1" max="10" required>
+
+        <button type="submit">Reserve Ticket</button>
+      </form>
+    </section>
+
+    <!-- Confirmation Section -->
+    <section id="confirmation">
+      <h2>Booking Confirmation</h2>
+      <div id="confirmationMessage"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Ticket Reservation System | Designed by Naveen</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
